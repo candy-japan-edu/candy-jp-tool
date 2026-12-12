@@ -1,5 +1,35 @@
 [
   {
+    "id": "update-1797078993861-aoyama-gakuin-dcac7caa",
+    "detected_at": "2026-12-12T12:36:33.861Z",
+    "school_id": "aoyama-gakuin",
+    "school_name": "青山学院大学",
+    "watch_url": "https://www.aoyama.ac.jp/admission/undergraduate/examination/",
+    "watch_label": "学部入学者選抜",
+    "official_pdf": "",
+    "candy_comment": "",
+    "candy_comment_at": null,
+    "previous_hash": "6d962c821737c5c5750c0e96d0651e971cc2f9296e8f187e1176254d368df315",
+    "current_hash": "03de198cedb65065c0d5b302047620a8a48d4c7a7c74ab82aab6db9d16376e18",
+    "content_length": 116755,
+    "final_url": "https://www.aoyama.ac.jp/admission/undergraduate/examination/"
+  },
+  {
+    "id": "update-1797079010668-hosei-6792a152",
+    "detected_at": "2026-12-12T12:36:50.668Z",
+    "school_id": "hosei",
+    "school_name": "法政大学",
+    "watch_url": "https://nyushi.hosei.ac.jp/nyushi/",
+    "watch_label": "入試情報サイト",
+    "official_pdf": "",
+    "candy_comment": "",
+    "candy_comment_at": null,
+    "previous_hash": "0a8e42768bf2e387834ce78b7a2a820bab7c90998544300a0390d0bac0135ddb",
+    "current_hash": "4c6682740357e1d6c3fe8dc5553b4240160cfb8ee04cac58386cba8a7c07eeee",
+    "content_length": 21263,
+    "final_url": "https://nyushi.hosei.ac.jp/nyushi/"
+  },
+  {
     "id": "update-1796991954595-kyoto-bc27d0bc",
     "detected_at": "2026-12-11T12:25:54.595Z",
     "school_id": "kyoto",
@@ -7473,35 +7503,5 @@
     "current_hash": "d33fa550fbd4188cf28946b36412c0fb949afe7c5a69a805f1eb8513de9e2c71",
     "content_length": 37748,
     "final_url": "https://ac.tsukuba.ac.jp/"
-  },
-  {
-    "id": "update-1789090678800-aoyama-gakuin-dcac7caa",
-    "detected_at": "2026-09-11T01:37:58.800Z",
-    "school_id": "aoyama-gakuin",
-    "school_name": "青山学院大学",
-    "watch_url": "https://www.aoyama.ac.jp/admission/undergraduate/examination/",
-    "watch_label": "学部入学者選抜",
-    "official_pdf": "",
-    "candy_comment": "",
-    "candy_comment_at": null,
-    "previous_hash": "5b92163a0ed55033eb64e414312f739c5f480d0f5205100b9082200e1b0685f7",
-    "current_hash": "6238065d4e7717f51a41fd3b2a8baee44b1dcacf7d3accd4033807c6e5c731f9",
-    "content_length": 116378,
-    "final_url": "https://www.aoyama.ac.jp/admission/undergraduate/examination/"
-  },
-  {
-    "id": "update-1789090686934-ritsumeikan-a5c2b3e2",
-    "detected_at": "2026-09-11T01:38:06.934Z",
-    "school_id": "ritsumeikan",
-    "school_name": "立命馆大学",
-    "watch_url": "https://admission.ritsumei.ac.jp/",
-    "watch_label": "入試情報",
-    "official_pdf": "",
-    "candy_comment": "",
-    "candy_comment_at": null,
-    "previous_hash": "4a9b5ac6224d740d5a1aed9c6ea55e1a109ad214b9105263eee89efe7f1e5f00",
-    "current_hash": "0f16d344e7e72743bc08bf46a6c8b7102054ddaa0640951d4ea37f35d59e5074",
-    "content_length": 86076,
-    "final_url": "https://admission.ritsumei.ac.jp/"
   }
 ]
