@@ -1,5 +1,35 @@
 [
   {
+    "id": "update-1798340377386-aoyama-gakuin-dcac7caa",
+    "detected_at": "2026-12-27T02:59:37.386Z",
+    "school_id": "aoyama-gakuin",
+    "school_name": "青山学院大学",
+    "watch_url": "https://www.aoyama.ac.jp/admission/undergraduate/examination/",
+    "watch_label": "学部入学者選抜",
+    "official_pdf": "",
+    "candy_comment": "",
+    "candy_comment_at": null,
+    "previous_hash": "4cf5c1d72722ac477a0f300d2f515f03fc12c4b611b4fc26ca008f6822164991",
+    "current_hash": "01747846b28f0ef1d46a5d089cc43b61c408f699d6132c8abe3ffa7814c0f2d8",
+    "content_length": 117024,
+    "final_url": "https://www.aoyama.ac.jp/admission/undergraduate/examination/"
+  },
+  {
+    "id": "update-1798340388543-hosei-6792a152",
+    "detected_at": "2026-12-27T02:59:48.543Z",
+    "school_id": "hosei",
+    "school_name": "法政大学",
+    "watch_url": "https://nyushi.hosei.ac.jp/nyushi/",
+    "watch_label": "入試情報サイト",
+    "official_pdf": "",
+    "candy_comment": "",
+    "candy_comment_at": null,
+    "previous_hash": "2b1630ba2d58f22ad52053c2c1a23236ff02e4703391712fc49ff8f69597717b",
+    "current_hash": "c0506035a5c123e720e760a2d038db17fafe479156388eee1b704cff6aa00471",
+    "content_length": 21263,
+    "final_url": "https://nyushi.hosei.ac.jp/nyushi/"
+  },
+  {
     "id": "update-1798255831588-tokyo-science-089fb563",
     "detected_at": "2026-12-26T03:30:31.588Z",
     "school_id": "tokyo-science",
@@ -7473,35 +7503,5 @@
     "current_hash": "6222aaa555eee754523595c05a9d9966e038e9e8ff2998dbd1817f36ea418793",
     "content_length": 116860,
     "final_url": "https://www.aoyama.ac.jp/admission/undergraduate/examination/"
-  },
-  {
-    "id": "update-1790735729199-ritsumeikan-a5c2b3e2",
-    "detected_at": "2026-09-30T02:35:29.199Z",
-    "school_id": "ritsumeikan",
-    "school_name": "立命馆大学",
-    "watch_url": "https://admission.ritsumei.ac.jp/",
-    "watch_label": "入試情報",
-    "official_pdf": "",
-    "candy_comment": "",
-    "candy_comment_at": null,
-    "previous_hash": "d519050bc5bf8b111de385923e2802f89c9b3fc28934c26ecdc455f7ba5a6d9f",
-    "current_hash": "1cff4cb830692ff069010f64674a337fbffe49c6af31288505cee8e8d4169f69",
-    "content_length": 85861,
-    "final_url": "https://admission.ritsumei.ac.jp/"
-  },
-  {
-    "id": "update-1790735731949-hosei-6792a152",
-    "detected_at": "2026-09-30T02:35:31.949Z",
-    "school_id": "hosei",
-    "school_name": "法政大学",
-    "watch_url": "https://nyushi.hosei.ac.jp/nyushi/",
-    "watch_label": "入試情報サイト",
-    "official_pdf": "",
-    "candy_comment": "",
-    "candy_comment_at": null,
-    "previous_hash": "72813044d49466309e79810472f91e56946d663ad8b4f1a6de3ec3e7dbff414e",
-    "current_hash": "13efcb4efdfe3073723eea966c1891e50f2f0124895a28ca93be525d4cf35c53",
-    "content_length": 21126,
-    "final_url": "https://nyushi.hosei.ac.jp/nyushi/"
   }
 ]
