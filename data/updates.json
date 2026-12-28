@@ -1,5 +1,35 @@
 [
   {
+    "id": "update-1798428789189-aoyama-gakuin-dcac7caa",
+    "detected_at": "2026-12-28T03:33:09.189Z",
+    "school_id": "aoyama-gakuin",
+    "school_name": "青山学院大学",
+    "watch_url": "https://www.aoyama.ac.jp/admission/undergraduate/examination/",
+    "watch_label": "学部入学者選抜",
+    "official_pdf": "",
+    "candy_comment": "",
+    "candy_comment_at": null,
+    "previous_hash": "01747846b28f0ef1d46a5d089cc43b61c408f699d6132c8abe3ffa7814c0f2d8",
+    "current_hash": "7cabe7352dd92c17fd5d5b0482fbb9add6a3fec0f244044df09b605bc50f95f7",
+    "content_length": 117024,
+    "final_url": "https://www.aoyama.ac.jp/admission/undergraduate/examination/"
+  },
+  {
+    "id": "update-1798428801152-hosei-6792a152",
+    "detected_at": "2026-12-28T03:33:21.152Z",
+    "school_id": "hosei",
+    "school_name": "法政大学",
+    "watch_url": "https://nyushi.hosei.ac.jp/nyushi/",
+    "watch_label": "入試情報サイト",
+    "official_pdf": "",
+    "candy_comment": "",
+    "candy_comment_at": null,
+    "previous_hash": "c0506035a5c123e720e760a2d038db17fafe479156388eee1b704cff6aa00471",
+    "current_hash": "2e855c903caff6c29b919fb006cee67e400e8577531ec5d24280b344de77845d",
+    "content_length": 21263,
+    "final_url": "https://nyushi.hosei.ac.jp/nyushi/"
+  },
+  {
     "id": "update-1798340377386-aoyama-gakuin-dcac7caa",
     "detected_at": "2026-12-27T02:59:37.386Z",
     "school_id": "aoyama-gakuin",
@@ -7473,35 +7503,5 @@
     "current_hash": "3c2afb5ffc4c9c347d34614d1a9aa42c1daa989a97054f31df6faab6c7b61f4d",
     "content_length": 39150,
     "final_url": "https://ac.tsukuba.ac.jp/"
-  },
-  {
-    "id": "update-1790735710871-chiba-66a42a7b",
-    "detected_at": "2026-09-30T02:35:10.871Z",
-    "school_id": "chiba",
-    "school_name": "千叶大学",
-    "watch_url": "https://www.chiba-u.ac.jp/admissions/",
-    "watch_label": "入試情報",
-    "official_pdf": "",
-    "candy_comment": "",
-    "candy_comment_at": null,
-    "previous_hash": "e4d193e48799f00fd283710e23820db45764619f4865c986148ffa17b7d38bf3",
-    "current_hash": "40b364645d5e768943b1f142b5752c5dab361505ae0c2cf3355bc176fcdfd7f5",
-    "content_length": 54185,
-    "final_url": "https://www.chiba-u.ac.jp/admissions/"
-  },
-  {
-    "id": "update-1790735721372-aoyama-gakuin-dcac7caa",
-    "detected_at": "2026-09-30T02:35:21.372Z",
-    "school_id": "aoyama-gakuin",
-    "school_name": "青山学院大学",
-    "watch_url": "https://www.aoyama.ac.jp/admission/undergraduate/examination/",
-    "watch_label": "学部入学者選抜",
-    "official_pdf": "",
-    "candy_comment": "",
-    "candy_comment_at": null,
-    "previous_hash": "29bb6ba8117409ac6eecec7ba84159c5bbeee569136238f605d6be98ce6b0c4c",
-    "current_hash": "6222aaa555eee754523595c05a9d9966e038e9e8ff2998dbd1817f36ea418793",
-    "content_length": 116860,
-    "final_url": "https://www.aoyama.ac.jp/admission/undergraduate/examination/"
   }
 ]
