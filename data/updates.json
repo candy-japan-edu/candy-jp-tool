@@ -1,5 +1,35 @@
 [
   {
+    "id": "update-1798689553990-aoyama-gakuin-dcac7caa",
+    "detected_at": "2026-12-31T03:59:13.990Z",
+    "school_id": "aoyama-gakuin",
+    "school_name": "青山学院大学",
+    "watch_url": "https://www.aoyama.ac.jp/admission/undergraduate/examination/",
+    "watch_label": "学部入学者選抜",
+    "official_pdf": "",
+    "candy_comment": "",
+    "candy_comment_at": null,
+    "previous_hash": "60a1a650068936a8e38ecb222640fa02fecd410c75e128ea50f5d35b0ac26a20",
+    "current_hash": "b7016e4ddc548ab431535e1331c9fce72842fd66c034dcef9e9d99a47334589d",
+    "content_length": 117024,
+    "final_url": "https://www.aoyama.ac.jp/admission/undergraduate/examination/"
+  },
+  {
+    "id": "update-1798689564852-hosei-6792a152",
+    "detected_at": "2026-12-31T03:59:24.852Z",
+    "school_id": "hosei",
+    "school_name": "法政大学",
+    "watch_url": "https://nyushi.hosei.ac.jp/nyushi/",
+    "watch_label": "入試情報サイト",
+    "official_pdf": "",
+    "candy_comment": "",
+    "candy_comment_at": null,
+    "previous_hash": "849b8b30cecd46a81767b2a077c93f9a859ff42761f352db1e32b05b59bb534e",
+    "current_hash": "92eaa8ea729cfe2ca3b06afd675c5928b721c7a61f5b4a0d07615f2e78676f5a",
+    "content_length": 21263,
+    "final_url": "https://nyushi.hosei.ac.jp/nyushi/"
+  },
+  {
     "id": "update-1798602777669-aoyama-gakuin-dcac7caa",
     "detected_at": "2026-12-30T03:52:57.669Z",
     "school_id": "aoyama-gakuin",
@@ -7473,35 +7503,5 @@
     "current_hash": "8c82bd30897e740dbe605cb1fa43693e6ed7eae90db47a908c3ab6ec34e4327e",
     "content_length": 19427,
     "final_url": "https://www.ynu.ac.jp/exam/faculty/essential/index.html"
-  },
-  {
-    "id": "update-1790822276573-tsukuba-800a14c5",
-    "detected_at": "2026-10-01T02:37:56.573Z",
-    "school_id": "tsukuba",
-    "school_name": "筑波大学",
-    "watch_url": "https://ac.tsukuba.ac.jp/",
-    "watch_label": "入試情報サイト",
-    "official_pdf": "",
-    "candy_comment": "",
-    "candy_comment_at": null,
-    "previous_hash": "3c2afb5ffc4c9c347d34614d1a9aa42c1daa989a97054f31df6faab6c7b61f4d",
-    "current_hash": "2956063fce4a3be16cd94def7e29273999076a771f8a4b941c6a623c804634f9",
-    "content_length": 39157,
-    "final_url": "https://ac.tsukuba.ac.jp/"
-  },
-  {
-    "id": "update-1790822286506-tokyo-science-university-92fb7b99",
-    "detected_at": "2026-10-01T02:38:06.506Z",
-    "school_id": "tokyo-science-university",
-    "school_name": "东京理科大学",
-    "watch_url": "https://www.tus.ac.jp/admissions/university/guideline/",
-    "watch_label": "募集要項",
-    "official_pdf": "",
-    "candy_comment": "",
-    "candy_comment_at": null,
-    "previous_hash": "12aff85b03ba62bf1d51bff4f6ce809fc7f51badc5441fd7d3f414e381d89dfd",
-    "current_hash": "95a96f1f8ba8a569f6771d802dc626150dfdbe81494b3a1166ac0059807fc63b",
-    "content_length": 87875,
-    "final_url": "https://www.tus.ac.jp/admissions/university/guideline/"
   }
 ]
