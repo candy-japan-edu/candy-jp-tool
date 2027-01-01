@@ -1,5 +1,35 @@
 [
   {
+    "id": "update-1798776861961-aoyama-gakuin-dcac7caa",
+    "detected_at": "2027-01-01T04:14:21.961Z",
+    "school_id": "aoyama-gakuin",
+    "school_name": "青山学院大学",
+    "watch_url": "https://www.aoyama.ac.jp/admission/undergraduate/examination/",
+    "watch_label": "学部入学者選抜",
+    "official_pdf": "",
+    "candy_comment": "",
+    "candy_comment_at": null,
+    "previous_hash": "b7016e4ddc548ab431535e1331c9fce72842fd66c034dcef9e9d99a47334589d",
+    "current_hash": "4b937b7eeeab5c7a16b78e03d360b571ea2133584b5e16f3fee50dd6ebaa837e",
+    "content_length": 117024,
+    "final_url": "https://www.aoyama.ac.jp/admission/undergraduate/examination/"
+  },
+  {
+    "id": "update-1798776873760-hosei-6792a152",
+    "detected_at": "2027-01-01T04:14:33.760Z",
+    "school_id": "hosei",
+    "school_name": "法政大学",
+    "watch_url": "https://nyushi.hosei.ac.jp/nyushi/",
+    "watch_label": "入試情報サイト",
+    "official_pdf": "",
+    "candy_comment": "",
+    "candy_comment_at": null,
+    "previous_hash": "92eaa8ea729cfe2ca3b06afd675c5928b721c7a61f5b4a0d07615f2e78676f5a",
+    "current_hash": "d68f2193a835d0c8866a3c07ce10ad2a6b97f3791bf20863431e6823e5190162",
+    "content_length": 21263,
+    "final_url": "https://nyushi.hosei.ac.jp/nyushi/"
+  },
+  {
     "id": "update-1798689553990-aoyama-gakuin-dcac7caa",
     "detected_at": "2026-12-31T03:59:13.990Z",
     "school_id": "aoyama-gakuin",
@@ -7473,35 +7503,5 @@
     "current_hash": "6afde597e9bff9ad1ad51bf0b72139fa3a264baa9854ae627eee70dd37f7ea0c",
     "content_length": 67981,
     "final_url": "https://www.kyushu-u.ac.jp/ja/admission/faculty/selection"
-  },
-  {
-    "id": "update-1790822268950-kobe-e456d444",
-    "detected_at": "2026-10-01T02:37:48.950Z",
-    "school_id": "kobe",
-    "school_name": "神户大学",
-    "watch_url": "https://www.kobe-u.ac.jp/ja/admissions/",
-    "watch_label": "入試情報",
-    "official_pdf": "",
-    "candy_comment": "",
-    "candy_comment_at": null,
-    "previous_hash": "2966c1acebd8e021eb9dcfcb81f3e7846028de348cac7a482d8ee69335aa9060",
-    "current_hash": "0cc1e5821c60d49d27d027498650a86252ddd866ac06e08e641fbb46f276212d",
-    "content_length": 62278,
-    "final_url": "https://www.kobe-u.ac.jp/ja/admissions/"
-  },
-  {
-    "id": "update-1790822272846-yokohama-national-2e15a761",
-    "detected_at": "2026-10-01T02:37:52.846Z",
-    "school_id": "yokohama-national",
-    "school_name": "横滨国立大学",
-    "watch_url": "https://www.ynu.ac.jp/exam/faculty/essential/index.html",
-    "watch_label": "学生募集要項",
-    "official_pdf": "",
-    "candy_comment": "",
-    "candy_comment_at": null,
-    "previous_hash": "1d21b02b09ab17c3c13a04b22db5cdc882ccc18764ff962f5742350fac806c6d",
-    "current_hash": "8c82bd30897e740dbe605cb1fa43693e6ed7eae90db47a908c3ab6ec34e4327e",
-    "content_length": 19427,
-    "final_url": "https://www.ynu.ac.jp/exam/faculty/essential/index.html"
   }
 ]
