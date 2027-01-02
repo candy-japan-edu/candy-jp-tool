@@ -1,5 +1,35 @@
 [
   {
+    "id": "update-1798861737907-aoyama-gakuin-dcac7caa",
+    "detected_at": "2027-01-02T03:48:57.907Z",
+    "school_id": "aoyama-gakuin",
+    "school_name": "青山学院大学",
+    "watch_url": "https://www.aoyama.ac.jp/admission/undergraduate/examination/",
+    "watch_label": "学部入学者選抜",
+    "official_pdf": "",
+    "candy_comment": "",
+    "candy_comment_at": null,
+    "previous_hash": "4b937b7eeeab5c7a16b78e03d360b571ea2133584b5e16f3fee50dd6ebaa837e",
+    "current_hash": "4bc7944ff4b3da911bbea428693fa13aff68d5740e70a6084904487e1b36687d",
+    "content_length": 117024,
+    "final_url": "https://www.aoyama.ac.jp/admission/undergraduate/examination/"
+  },
+  {
+    "id": "update-1798861749612-hosei-6792a152",
+    "detected_at": "2027-01-02T03:49:09.612Z",
+    "school_id": "hosei",
+    "school_name": "法政大学",
+    "watch_url": "https://nyushi.hosei.ac.jp/nyushi/",
+    "watch_label": "入試情報サイト",
+    "official_pdf": "",
+    "candy_comment": "",
+    "candy_comment_at": null,
+    "previous_hash": "d68f2193a835d0c8866a3c07ce10ad2a6b97f3791bf20863431e6823e5190162",
+    "current_hash": "4427d2b6a463a911b9a0674e6d394d41f44caa8c3d078dadfaa03aedb942b859",
+    "content_length": 21263,
+    "final_url": "https://nyushi.hosei.ac.jp/nyushi/"
+  },
+  {
     "id": "update-1798776861961-aoyama-gakuin-dcac7caa",
     "detected_at": "2027-01-01T04:14:21.961Z",
     "school_id": "aoyama-gakuin",
@@ -7473,35 +7503,5 @@
     "current_hash": "f3314769288eea7da7c06d03aa719df3c392c423acca0ba45df94343df87737e",
     "content_length": 116860,
     "final_url": "https://www.aoyama.ac.jp/admission/undergraduate/examination/"
-  },
-  {
-    "id": "update-1790909007110-hosei-6792a152",
-    "detected_at": "2026-10-02T02:43:27.110Z",
-    "school_id": "hosei",
-    "school_name": "法政大学",
-    "watch_url": "https://nyushi.hosei.ac.jp/nyushi/",
-    "watch_label": "入試情報サイト",
-    "official_pdf": "",
-    "candy_comment": "",
-    "candy_comment_at": null,
-    "previous_hash": "939582542c5ff90141fa885a6039e00decc15fe747e7ea95da0f52d83a0e04d1",
-    "current_hash": "8c76a11ee2aeab133a6d993bb48fb9740d540b1a1a0ad7991b5abcb97d6f8190",
-    "content_length": 21126,
-    "final_url": "https://nyushi.hosei.ac.jp/nyushi/"
-  },
-  {
-    "id": "update-1790822266109-kyushu-a96208c0",
-    "detected_at": "2026-10-01T02:37:46.109Z",
-    "school_id": "kyushu",
-    "school_name": "九州大学",
-    "watch_url": "https://www.kyushu-u.ac.jp/ja/admission/faculty/selection",
-    "watch_label": "学部入学者選抜",
-    "official_pdf": "",
-    "candy_comment": "",
-    "candy_comment_at": null,
-    "previous_hash": "555ed870b0d661c4795f59107dcd5f2ee5efb1028474cff8eb6389a35fb48023",
-    "current_hash": "6afde597e9bff9ad1ad51bf0b72139fa3a264baa9854ae627eee70dd37f7ea0c",
-    "content_length": 67981,
-    "final_url": "https://www.kyushu-u.ac.jp/ja/admission/faculty/selection"
   }
 ]
